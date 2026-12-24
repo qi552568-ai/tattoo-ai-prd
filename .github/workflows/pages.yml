@@ -24,6 +24,7 @@ jobs:
           mkdir -p site
           unzip -q site-part-1.zip -d site
           unzip -q site-part-2.zip -d site
+          unzip -oq site-update-v5.zip -d site
           test -f site/index.html
           test -f site/assets/monetization.html
       - uses: actions/upload-pages-artifact@v3
